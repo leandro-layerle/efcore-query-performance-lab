@@ -1,0 +1,25 @@
+@host = http://localhost:5000
+
+### Home
+GET {{host}}/
+
+### Available orders
+GET {{host}}/lab/orders
+
+### Run all scenarios without SQL
+GET {{host}}/lab/run/ORD-HEAVY-001
+
+### Run all scenarios with generated SQL
+GET {{host}}/lab/run/ORD-HEAVY-001?includeSql=true
+
+### Single include
+GET {{host}}/lab/scenarios/single-include/ORD-HEAVY-001?includeSql=true
+
+### Multiple collection includes - single query
+GET {{host}}/lab/scenarios/multiple-includes-single-query/ORD-HEAVY-001?includeSql=true
+
+### Multiple collection includes - split query
+GET {{host}}/lab/scenarios/multiple-includes-split-query/ORD-HEAVY-001?includeSql=true
+
+### Projection summary
+GET {{host}}/lab/scenarios/projection-summary/ORD-HEAVY-001?includeSql=true
